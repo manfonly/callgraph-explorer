@@ -1,7 +1,11 @@
 module.exports = {
   content: [
     './index.html',
-    './**/*.{ts,tsx}',
+    './App.tsx',
+    './index.tsx',
+    './components/**/*.{ts,tsx}',
+    './services/**/*.{ts,tsx}',
+    './types.ts',
   ],
   theme: {
     extend: {},
