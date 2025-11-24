@@ -1,0 +1,5 @@
+{
+  "name": "CallGraph Explorer",
+  "description": "A visualization tool for IAR EWARM .cgx XML call graph files. Analyze function dependencies, stack usage, and search through call chains.",
+  "requestFramePermissions": []
+}
